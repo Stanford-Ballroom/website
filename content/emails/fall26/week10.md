@@ -30,7 +30,7 @@ Happy Week 10!
 
 {{< email-overview >}}
 
-Welcome back from Thanksgiving break! Monday is our last class of the quarter. We’ll be in the **Havana Room** at the [Graduate Community Center](https://maps.stanford.edu/ada/building-ada.cfm?FACIL_ID=10-590) this week, same time as usual :).
+Welcome back from Thanksgiving break! Monday is our last class of the quarter. We’ll be in the **Havana Room** at the [Graduate Community Center](https://maps.stanford.edu/ada/building-ada.cfm?FACIL_ID=10-590) this week, same time as usual :). The room is next to Ray’s Grill, and you can enter directly from outside.
 
 {{< email-lessons >}}
 
